@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>Wonder Toon Curious Corner</title>
+<link>https://ashraf-studio.github.io/</link>
+<atom:link href="https://ashraf-studio.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Big questions, simple answers, plus a free large-print word search. By Ashraf Studio.</description>
+<language>en</language>
+<managingEditor>ash017770@gmail.com (Ashraf Studio)</managingEditor>
+<image><url>https://ashraf-studio.github.io/logo.png</url><title>Wonder Toon Curious Corner</title><link>https://ashraf-studio.github.io/</link></image>
+<item><title>Why Do Onions Make You Cry?</title><link>https://ashraf-studio.github.io/why-do-onions-make-you-cry.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/why-do-onions-make-you-cry.html</guid><pubDate>Mon, 28 Dec 2026 15:30:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>The gas onions release and why your eyes answer with tears.</description>
+</item>
+<item><title>Why Do We Yawn? And Why Is It Contagious?</title><link>https://ashraf-studio.github.io/why-do-we-yawn.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/why-do-we-yawn.html</guid><pubDate>Sun, 27 Dec 2026 21:12:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>What yawning may do for the brain, and why seeing one triggers yours.</description>
+</item>
+<item><title>Why Do We Dream?</title><link>https://ashraf-studio.github.io/why-do-we-dream.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/why-do-we-dream.html</guid><pubDate>Sun, 27 Dec 2026 09:49:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>Your brain's night-time storyteller, explained simply.</description>
+</item>
+<item><title>Two Neighbours Celebrate New Year 24 Hours Apart</title><link>https://ashraf-studio.github.io/new-year-24-hours-apart.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/new-year-24-hours-apart.html</guid><pubDate>Sun, 27 Dec 2026 09:16:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>Samoa skipped a whole day in 2011.</description>
+<media:content url="https://ashraf-studio.github.io/pins/08-new-year-24-hours.png" medium="image" type="image/png"/>
+</item>
+<item><title>Why Is the Sky Blue?</title><link>https://ashraf-studio.github.io/why-is-the-sky-blue.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/why-is-the-sky-blue.html</guid><pubDate>Sun, 27 Dec 2026 09:16:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>Rayleigh scattering in simple words.</description>
+<media:content url="https://ashraf-studio.github.io/pins/04-why-sky-blue.png" medium="image" type="image/png"/>
+</item>
+<item><title>How Do Zippers Work?</title><link>https://ashraf-studio.github.io/how-do-zippers-work.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/how-do-zippers-work.html</guid><pubDate>Sun, 27 Dec 2026 09:16:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>Tiny teeth, one clever slider.</description>
+</item>
+<item><title>If Earth Is Round, Why Does Water Look Flat?</title><link>https://ashraf-studio.github.io/why-does-water-look-flat.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/why-does-water-look-flat.html</guid><pubDate>Sun, 27 Dec 2026 09:16:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>Both true — it is about size.</description>
+</item>
+<item><title>What If Earth Stopped Spinning for 1 Second?</title><link>https://ashraf-studio.github.io/what-if-earth-stopped-spinning.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/what-if-earth-stopped-spinning.html</guid><pubDate>Sun, 27 Dec 2026 09:16:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>You are moving 1,670 km/h standing still.</description>
+<media:content url="https://ashraf-studio.github.io/pins/05-earth-stopped.png" medium="image" type="image/png"/>
+</item>
+<item><title>Free Large-Print Word Search Printable</title><link>https://ashraf-studio.github.io/printable-word-search.html</link><guid isPermaLink="true">https://ashraf-studio.github.io/printable-word-search.html</guid><pubDate>Sun, 27 Dec 2026 09:16:00 +0600</pubDate><dc:creator>Ashraf Studio</dc:creator><description>Free printable, big letters, no backward words, no sign-up.</description>
+<media:content url="https://ashraf-studio.github.io/pins/01-free-printable-word-search.png" medium="image" type="image/png"/>
+</item>
+</channel>
+</rss>
